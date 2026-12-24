@@ -1,197 +1,12 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NYC 311 live analytics</title>
-<style>:root{color-scheme:light dark;--a:#1687a7}body{font:15px system-ui;max-width:850px;margin:auto;padding:16px}svg{width:100%}.w{overflow-x:auto}td,th{padding:4px 8px;text-align:left}
-.r{display:grid;grid-template-columns:30% 1fr 5em;gap:8px}i{background:#8883}b{display:block;height:100%;background:var(--a)}</style>
-<h1>NYC 311 live analytics</h1><p>Updated 2026-12-24. 162,560 requests analysed in detail; 3,981,720 counted over the year.</p><h2>Daily requests, last year</h2><svg viewBox="0 0 600 160"><polyline points="0.0,104.2 1.6,114.0 3.3,99.6 4.9,103.8 6.6,98.4 8.2,93.7 9.9,89.8 11.5,98.0 13.2,101.0 14.8,87.9 16.5,97.6 18.1,99.1 19.8,81.4 21.4,87.8 23.1,87.3 24.7,86.9 26.4,91.1 28.0,101.7 29.7,99.6 31.3,84.2 33.0,89.6 34.6,91.9 36.3,90.2 37.9,86.8 39.6,103.2 41.2,107.0 42.9,92.2 44.5,74.7 46.2,76.6 47.8,85.3 49.5,85.6 51.1,71.3 52.7,77.8 54.4,54.4 56.0,32.4 57.7,46.5 59.3,56.7 61.0,56.1 62.6,72.9 64.3,54.6 65.9,64.1 67.6,72.1 69.2,78.8 70.9,80.3 72.5,85.1 74.2,83.1 75.8,62.0 77.5,59.9 79.1,72.1 80.8,80.8 82.4,84.4 84.1,86.7 85.7,97.0 87.4,97.2 89.0,95.4 90.7,89.3 92.3,90.2 94.0,85.5 95.6,87.7 97.3,93.3 98.9,97.2 100.5,56.3 102.2,10.0 103.8,67.1 105.5,76.6 107.1,83.7 108.8,94.3 110.4,95.7 112.1,83.2 113.7,87.8 115.4,81.8 117.0,85.6 118.7,75.6 120.3,90.3 122.0,83.3 123.6,64.3 125.3,73.3 126.9,78.5 128.6,82.5 130.2,79.0 131.9,92.1 133.5,91.9 135.2,82.1 136.8,78.7 138.5,79.9 140.1,81.6 141.8,86.7 143.4,91.7 145.1,92.8 146.7,82.2 148.4,79.2 150.0,85.1 151.6,81.3 153.3,85.9 154.9,92.7 156.6,91.9 158.2,79.9 159.9,78.7 161.5,83.5 163.2,92.5 164.8,92.5 166.5,97.7 168.1,104.1 169.8,87.3 171.4,87.7 173.1,90.5 174.7,92.5 176.4,91.9 178.0,95.2 179.7,93.7 181.3,83.3 183.0,78.0 184.6,82.7 186.3,84.2 187.9,85.4 189.6,93.2 191.2,99.2 192.9,83.8 194.5,83.4 196.2,90.7 197.8,85.8 199.5,87.9 201.1,101.9 202.7,94.7 204.4,84.4 206.0,86.6 207.7,90.2 209.3,90.2 211.0,86.9 212.6,92.5 214.3,96.8 215.9,82.6 217.6,80.0 219.2,88.4 220.9,88.6 222.5,87.2 224.2,96.2 225.8,94.9 227.5,83.7 229.1,83.7 230.8,85.3 232.4,88.3 234.1,83.4 235.7,84.8 237.4,80.2 239.0,81.0 240.7,75.6 242.3,73.1 244.0,77.1 245.6,86.7 247.3,103.0 248.9,101.2 250.5,89.8 252.2,74.5 253.8,80.9 255.5,83.1 257.1,80.1 258.8,89.7 260.4,81.1 262.1,78.9 263.7,80.3 265.4,80.6 267.0,82.7 268.7,79.7 270.3,86.9 272.0,74.2 273.6,76.4 275.3,78.3 276.9,82.3 278.6,83.8 280.2,84.0 281.9,89.1 283.5,85.9 285.2,80.7 286.8,82.5 288.5,87.7 290.1,85.2 291.8,88.8 293.4,87.7 295.1,79.7 296.7,82.1 298.4,87.5 300.0,81.7 301.6,84.3 303.3,83.8 304.9,91.0 306.6,84.0 308.2,78.1 309.9,82.0 311.5,80.2 313.2,64.3 314.8,70.9 316.5,70.5 318.1,76.0 319.8,81.0 321.4,80.2 323.1,80.6 324.7,84.5 326.4,85.5 328.0,95.2 329.7,87.9 331.3,80.1 333.0,81.5 334.6,85.7 336.3,88.9 337.9,84.7 339.6,94.0 341.2,90.3 342.9,77.6 344.5,86.1 346.2,86.9 347.8,86.6 349.5,85.7 351.1,90.3 352.7,80.5 354.4,82.4 356.0,87.3 357.7,87.7 359.3,91.0 361.0,86.2 362.6,90.4 364.3,91.3 365.9,82.6 367.6,82.6 369.2,88.5 370.9,87.8 372.5,85.2 374.2,90.7 375.8,86.3 377.5,81.0 379.1,83.9 380.8,85.3 382.4,86.9 384.1,86.8 385.7,92.7 387.4,95.0 389.0,84.9 390.7,84.2 392.3,85.9 394.0,83.6 395.6,80.7 397.3,90.0 398.9,85.3 400.5,79.8 402.2,84.5 403.8,86.5 405.5,90.0 407.1,85.2 408.8,91.0 410.4,88.8 412.1,82.7 413.7,90.9 415.4,89.3 417.0,85.0 418.7,87.0 420.3,94.6 422.0,87.4 423.6,86.4 425.3,80.3 426.9,83.0 428.6,85.2 430.2,80.1 431.9,79.7 433.5,93.0 435.2,80.1 436.8,86.8 438.5,80.2 440.1,81.1 441.8,78.0 443.4,85.6 445.1,97.6 446.7,86.1 448.4,83.7 450.0,83.1 451.6,84.9 453.3,83.3 454.9,97.2 456.6,94.7 458.2,79.1 459.9,77.9 461.5,78.6 463.2,77.6 464.8,79.2 466.5,85.8 468.1,96.2 469.8,80.1 471.4,79.8 473.1,80.2 474.7,83.0 476.4,82.5 478.0,90.0 479.7,102.9 481.3,91.6 483.0,80.5 484.6,81.9 486.3,84.1 487.9,87.1 489.6,85.4 491.2,81.0 492.9,71.4 494.5,76.3 496.2,76.9 497.8,82.4 499.5,75.8 501.1,85.0 502.7,87.2 504.4,74.5 506.0,79.4 507.7,78.8 509.3,81.2 511.0,81.4 512.6,82.8 514.3,86.4 515.9,78.9 517.6,90.1 519.2,84.5 520.9,86.8 522.5,92.6 524.2,95.2 525.8,90.0 527.5,72.5 529.1,76.9 530.8,87.6 532.4,74.2 534.1,74.0 535.7,79.4 537.4,82.0 539.0,68.2 540.7,76.2 542.3,82.1 544.0,78.7 545.6,82.3 547.3,88.3 548.9,88.1 550.5,84.6 552.2,77.5 553.8,81.3 555.5,94.9 557.1,86.4 558.8,95.4 560.4,93.3 562.1,75.6 563.7,74.7 565.4,76.6 567.0,81.0 568.7,82.7 570.3,89.6 572.0,89.9 573.6,75.8 575.3,77.6 576.9,79.7 578.6,81.2 580.2,82.7 581.9,90.6 583.5,93.2 585.2,82.8 586.8,86.3 588.5,77.6 590.1,78.8 591.8,83.2 593.4,95.6 595.1,92.9 596.7,83.0 598.4,88.1 600.0,150.0" fill="none" stroke="var(--a)" stroke-width="1.5"/></svg><small>475 to 22,805 requests a day</small><h2>Forecast, next 14 days</h2><div class="r"><span>24 Dec</span><i><b style="width:33.1%"></b></i><span>3,901</span></div><div class="r"><span>25 Dec</span><i><b style="width:52.3%"></b></i><span>6,167</span></div><div class="r"><span>26 Dec</span><i><b style="width:55.5%"></b></i><span>6,540</span></div><div class="r"><span>27 Dec</span><i><b style="width:64.4%"></b></i><span>7,586</span></div><div class="r"><span>28 Dec</span><i><b style="width:81.6%"></b></i><span>9,624</span></div><div class="r"><span>29 Dec</span><i><b style="width:85.3%"></b></i><span>10,051</span></div><div class="r"><span>30 Dec</span><i><b style="width:86.3%"></b></i><span>10,167</span></div><div class="r"><span>31 Dec</span><i><b style="width:88.7%"></b></i><span>10,458</span></div><div class="r"><span>01 Jan</span><i><b style="width:91.1%"></b></i><span>10,737</span></div><div class="r"><span>02 Jan</span><i><b style="width:83.3%"></b></i><span>9,821</span></div><div class="r"><span>03 Jan</span><i><b style="width:85.7%"></b></i><span>10,098</span></div><div class="r"><span>04 Jan</span><i><b style="width:99.1%"></b></i><span>11,680</span></div><div class="r"><span>05 Jan</span><i><b style="width:100.0%"></b></i><span>11,787</span></div><div class="r"><span>06 Jan</span><i><b style="width:93.3%"></b></i><span>11,002</span></div><p>Average error on the last 28 days (one day ahead): 846. Same day last week: 1,063.</p><h2>Unusual days</h2><div class="w"><table class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>day</th>
-      <th>requests</th>
-      <th>score</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>24 Dec 2025</td>
-      <td>7780</td>
-      <td>-4.1</td>
-    </tr>
-    <tr>
-      <td>25 Dec 2025</td>
-      <td>6216</td>
-      <td>-5.7</td>
-    </tr>
-    <tr>
-      <td>24 Jan 2026</td>
-      <td>13022</td>
-      <td>3.8</td>
-    </tr>
-    <tr>
-      <td>26 Jan 2026</td>
-      <td>15728</td>
-      <td>5.2</td>
-    </tr>
-    <tr>
-      <td>27 Jan 2026</td>
-      <td>19226</td>
-      <td>9.2</td>
-    </tr>
-    <tr>
-      <td>28 Jan 2026</td>
-      <td>16983</td>
-      <td>7.0</td>
-    </tr>
-    <tr>
-      <td>29 Jan 2026</td>
-      <td>15362</td>
-      <td>5.3</td>
-    </tr>
-    <tr>
-      <td>30 Jan 2026</td>
-      <td>15448</td>
-      <td>5.6</td>
-    </tr>
-    <tr>
-      <td>01 Feb 2026</td>
-      <td>15685</td>
-      <td>7.1</td>
-    </tr>
-    <tr>
-      <td>08 Feb 2026</td>
-      <td>14515</td>
-      <td>5.7</td>
-    </tr>
-    <tr>
-      <td>09 Feb 2026</td>
-      <td>14845</td>
-      <td>4.1</td>
-    </tr>
-    <tr>
-      <td>23 Feb 2026</td>
-      <td>15424</td>
-      <td>4.8</td>
-    </tr>
-    <tr>
-      <td>24 Feb 2026</td>
-      <td>22805</td>
-      <td>13.5</td>
-    </tr>
-    <tr>
-      <td>02 Jul 2026</td>
-      <td>14141</td>
-      <td>3.9</td>
-    </tr>
-    <tr>
-      <td>04 Jul 2026</td>
-      <td>13149</td>
-      <td>3.9</td>
-    </tr>
-    <tr>
-      <td>23 Dec 2026</td>
-      <td>475</td>
-      <td>-12.9</td>
-    </tr>
-  </tbody>
-</table></div><h2>Top complaints</h2><div class="w"><table class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>name</th>
-      <th>requests</th>
-      <th>closed_24h_pct</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Illegal Parking</td>
-      <td>28056</td>
-      <td>99.7</td>
-    </tr>
-    <tr>
-      <td>HEAT/HOT WATER</td>
-      <td>23200</td>
-      <td>17.3</td>
-    </tr>
-    <tr>
-      <td>Noise - Residential</td>
-      <td>14557</td>
-      <td>99.7</td>
-    </tr>
-    <tr>
-      <td>Blocked Driveway</td>
-      <td>7921</td>
-      <td>99.9</td>
-    </tr>
-    <tr>
-      <td>Noise - Street/Sidewalk</td>
-      <td>4916</td>
-      <td>99.8</td>
-    </tr>
-    <tr>
-      <td>UNSANITARY CONDITION</td>
-      <td>4646</td>
-      <td>2.3</td>
-    </tr>
-    <tr>
-      <td>Noise</td>
-      <td>3035</td>
-      <td>18.1</td>
-    </tr>
-    <tr>
-      <td>Abandoned Vehicle</td>
-      <td>2900</td>
-      <td>99.5</td>
-    </tr>
-    <tr>
-      <td>PLUMBING</td>
-      <td>2893</td>
-      <td>4.7</td>
-    </tr>
-    <tr>
-      <td>Street Condition</td>
-      <td>2824</td>
-      <td>38.3</td>
-    </tr>
-  </tbody>
-</table></div><h2>Boroughs</h2><div class="w"><table class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>name</th>
-      <th>requests</th>
-      <th>closed_24h_pct</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>BROOKLYN</td>
-      <td>53185</td>
-      <td>55.9</td>
-    </tr>
-    <tr>
-      <td>QUEENS</td>
-      <td>35958</td>
-      <td>62.9</td>
-    </tr>
-    <tr>
-      <td>MANHATTAN</td>
-      <td>35422</td>
-      <td>49.6</td>
-    </tr>
-    <tr>
-      <td>BRONX</td>
-      <td>32699</td>
-      <td>46.3</td>
-    </tr>
-    <tr>
-      <td>STATEN ISLAND</td>
-      <td>5132</td>
-      <td>54.0</td>
-    </tr>
-    <tr>
-      <td>Unspecified</td>
-      <td>164</td>
-      <td>17.7</td>
-    </tr>
-  </tbody>
-</table></div><h2>Statistical tests</h2><div class="w"><table class="dataframe">
+<style>:root{color-scheme:light dark}*{box-sizing:border-box}body{font:14px system-ui;max-width:1100px;margin:auto;padding:16px}
+main,.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}.kpi{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:14px}
+section,.kpi div{border:1px solid #8884;border-radius:12px;padding:14px;min-width:0}.wide{grid-column:1/-1}h2{font-size:15px;margin:0 0 10px}.kpi b{display:block;font-size:28px;color:#1687a7}
+svg{width:100%}text{fill:currentColor;font-size:11px}.w{overflow:auto;max-height:320px}td,th{padding:4px 8px;text-align:left}
+.r{display:grid;grid-template-columns:34% 1fr 5em;gap:8px;margin:3px 0}.r i{background:#8882}.r b{display:block;height:100%;background:#1687a7}
+.d{display:flex;gap:20px;align-items:center}.d svg{width:160px}.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.flow div{border:2px solid #1687a7;border-radius:8px;padding:8px 12px}.flow em{font-style:normal}</style>
+<h1>NYC 311 live analytics</h1><p>Updated 2026-12-24. 162,560 requests analysed in detail.</p>
+<div class="kpi"><div>Requests, last year<b>3,981,720</b></div><div>Average per day<b>10,909</b></div><div>Closed within 24h<b>54%</b></div><div>Median hours to close<b>7.1</b></div></div><main><section class=wide><h2>Project workflow</h2><div class="flow"><div>NYC Open Data API</div><em>→</em><div>Cleaning</div><em>→</em><div>SQL and statistics</div><em>→</em><div>Forecast and anomalies</div><em>→</em><div>Clustering</div><em>→</em><div>ML models</div><em>→</em><div>Dashboard and Excel</div></div><p>GitHub Actions is scheduled to run this every day.</p></section><section class=wide><h2>Daily requests (dots mark unusual days)</h2><svg viewBox="0 0 610 205"><line x1="50" x2="590" y1="180.0" y2="180.0" stroke="#8884"/><text x="44" y="184" text-anchor="end">475</text><line x1="50" x2="590" y1="125.0" y2="125.0" stroke="#8884"/><text x="44" y="129" text-anchor="end">7,918</text><line x1="50" x2="590" y1="70.0" y2="70.0" stroke="#8884"/><text x="44" y="74" text-anchor="end">15,362</text><line x1="50" x2="590" y1="15.0" y2="15.0" stroke="#8884"/><text x="44" y="19" text-anchor="end">22,805</text><polyline fill="none" stroke="#1687a7" stroke-width="2" points="50.0,126.0 51.5,137.6 53.0,120.6 54.5,125.6 55.9,119.2 57.4,113.7 58.9,109.0 60.4,118.8 61.9,122.2 63.4,106.8 64.8,118.3 66.3,120.0 67.8,99.2 69.3,106.7 70.8,106.1 72.3,105.7 73.7,110.6 75.2,123.1 76.7,120.6 78.2,102.4 79.7,108.8 81.2,111.5 82.6,109.5 84.1,105.6 85.6,124.9 87.1,129.3 88.6,111.9 90.1,91.3 91.5,93.5 93.0,103.8 94.5,104.1 96.0,87.3 97.5,94.9 99.0,67.3 100.4,41.4 101.9,58.0 103.4,70.0 104.9,69.4 106.4,89.1 107.9,67.6 109.3,78.8 110.8,88.2 112.3,96.1 113.8,97.8 115.3,103.5 116.8,101.1 118.2,76.3 119.7,73.8 121.2,88.2 122.7,98.4 124.2,102.7 125.7,105.4 127.1,117.5 128.6,117.8 130.1,115.7 131.6,108.5 133.1,109.5 134.6,104.0 136.0,106.6 137.5,113.1 139.0,117.8 140.5,69.5 142.0,15.0 143.5,82.3 144.9,93.5 146.4,101.9 147.9,114.3 149.4,116.0 150.9,101.3 152.4,106.7 153.8,99.6 155.3,104.1 156.8,92.3 158.3,109.7 159.8,101.4 161.3,79.0 162.7,89.5 164.2,95.7 165.7,100.5 167.2,96.3 168.7,111.7 170.2,111.6 171.6,100.0 173.1,96.0 174.6,97.4 176.1,99.4 177.6,105.4 179.1,111.3 180.5,112.6 182.0,100.1 183.5,96.6 185.0,103.5 186.5,99.0 188.0,104.4 189.5,112.5 190.9,111.5 192.4,97.4 193.9,96.0 195.4,101.7 196.9,112.2 198.4,112.2 199.8,118.4 201.3,125.9 202.8,106.1 204.3,106.5 205.8,109.9 207.3,112.3 208.7,111.5 210.2,115.4 211.7,113.6 213.2,101.3 214.7,95.1 216.2,100.7 217.6,102.4 219.1,103.9 220.6,113.0 222.1,120.1 223.6,101.9 225.1,101.5 226.5,110.1 228.0,104.4 229.5,106.9 231.0,123.3 232.5,114.8 234.0,102.6 235.4,105.3 236.9,109.5 238.4,109.6 239.9,105.7 241.4,112.2 242.9,117.3 244.3,100.5 245.8,97.5 247.3,107.5 248.8,107.6 250.3,106.0 251.8,116.6 253.2,115.0 254.7,101.9 256.2,101.9 257.7,103.8 259.2,107.3 260.7,101.5 262.1,103.2 263.6,97.8 265.1,98.7 266.6,92.3 268.1,89.4 269.6,94.0 271.0,105.4 272.5,124.6 274.0,122.5 275.5,109.1 277.0,91.0 278.5,98.6 279.9,101.1 281.4,97.6 282.9,109.0 284.4,98.8 285.9,96.2 287.4,97.8 288.8,98.2 290.3,100.6 291.8,97.1 293.3,105.6 294.8,90.7 296.3,93.3 297.7,95.5 299.2,100.2 300.7,101.9 302.2,102.2 303.7,108.3 305.2,104.5 306.6,98.3 308.1,100.4 309.6,106.6 311.1,103.6 312.6,107.8 314.1,106.5 315.5,97.2 317.0,100.0 318.5,106.4 320.0,99.5 321.5,102.5 323.0,102.0 324.5,110.4 325.9,102.2 327.4,95.2 328.9,99.9 330.4,97.8 331.9,79.0 333.4,86.8 334.8,86.3 336.3,92.8 337.8,98.7 339.3,97.7 340.8,98.2 342.3,102.8 343.7,104.0 345.2,115.5 346.7,106.8 348.2,97.6 349.7,99.2 351.2,104.3 352.6,108.0 354.1,103.0 355.6,114.0 357.1,109.7 358.6,94.6 360.1,104.6 361.5,105.7 363.0,105.3 364.5,104.3 366.0,109.6 367.5,98.1 369.0,100.3 370.4,106.1 371.9,106.6 373.4,110.5 374.9,104.8 376.4,109.7 377.9,110.8 379.3,100.5 380.8,100.5 382.3,107.5 383.8,106.8 385.3,103.7 386.8,110.1 388.2,105.0 389.7,98.7 391.2,102.1 392.7,103.7 394.2,105.6 395.7,105.5 397.1,112.5 398.6,115.2 400.1,103.3 401.6,102.4 403.1,104.4 404.6,101.8 406.0,98.4 407.5,109.3 409.0,103.8 410.5,97.3 412.0,102.8 413.5,105.1 414.9,109.3 416.4,103.7 417.9,110.5 419.4,107.9 420.9,100.7 422.4,110.3 423.8,108.4 425.3,103.4 426.8,105.7 428.3,114.8 429.8,106.2 431.3,105.0 432.7,97.9 434.2,101.1 435.7,103.7 437.2,97.6 438.7,97.2 440.2,112.8 441.6,97.6 443.1,105.5 444.6,97.7 446.1,98.8 447.6,95.1 449.1,104.1 450.5,118.2 452.0,104.7 453.5,101.9 455.0,101.1 456.5,103.2 458.0,101.4 459.5,117.8 460.9,114.8 462.4,96.4 463.9,95.0 465.4,95.9 466.9,94.7 468.4,96.5 469.8,104.3 471.3,116.6 472.8,97.6 474.3,97.2 475.8,97.7 477.3,101.0 478.7,100.5 480.2,109.3 481.7,124.5 483.2,111.1 484.7,98.1 486.2,99.8 487.6,102.3 489.1,105.8 490.6,103.9 492.1,98.7 493.6,87.3 495.1,93.1 496.5,93.9 498.0,100.3 499.5,92.5 501.0,103.4 502.5,106.0 504.0,91.0 505.4,96.8 506.9,96.1 508.4,98.9 509.9,99.2 511.4,100.7 512.9,105.1 514.3,96.3 515.8,109.4 517.3,102.8 518.8,105.5 520.3,112.4 521.8,115.4 523.2,109.2 524.7,88.7 526.2,93.8 527.7,106.4 529.2,90.6 530.7,90.5 532.1,96.8 533.6,99.8 535.1,83.6 536.6,93.0 538.1,99.9 539.6,96.0 541.0,100.2 542.5,107.3 544.0,107.0 545.5,103.0 547.0,94.6 548.5,99.0 549.9,115.0 551.4,105.0 552.9,115.6 554.4,113.1 555.9,92.4 557.4,91.2 558.8,93.5 560.3,98.7 561.8,100.7 563.3,108.8 564.8,109.2 566.3,92.5 567.7,94.7 569.2,97.1 570.7,98.9 572.2,100.7 573.7,109.9 575.2,113.0 576.6,100.8 578.1,104.9 579.6,94.6 581.1,96.1 582.6,101.3 584.1,115.9 585.5,112.7 587.0,101.0 588.5,107.1 590.0,180.0"/><circle cx="50.0" cy="126.02216748768473" r="4" fill="#e0663f"/><circle cx="51.48351648351648" cy="137.57881773399015" r="4" fill="#e0663f"/><circle cx="95.98901098901098" cy="87.28817733990148" r="4" fill="#e0663f"/><circle cx="98.95604395604396" cy="67.29310344827586" r="4" fill="#e0663f"/><circle cx="100.43956043956044" cy="41.445812807881765" r="4" fill="#e0663f"/><circle cx="101.92307692307692" cy="58.01970443349754" r="4" fill="#e0663f"/><circle cx="103.4065934065934" cy="69.99753694581281" r="4" fill="#e0663f"/><circle cx="104.8901098901099" cy="69.36206896551725" r="4" fill="#e0663f"/><circle cx="107.85714285714286" cy="67.61083743842364" r="4" fill="#e0663f"/><circle cx="118.24175824175825" cy="76.25615763546797" r="4" fill="#e0663f"/><circle cx="119.72527472527473" cy="73.81773399014779" r="4" fill="#e0663f"/><circle cx="140.4945054945055" cy="69.53940886699507" r="4" fill="#e0663f"/><circle cx="141.97802197802196" cy="15.0" r="4" fill="#e0663f"/><circle cx="331.86813186813185" cy="79.01970443349754" r="4" fill="#e0663f"/><circle cx="334.83516483516485" cy="86.34975369458128" r="4" fill="#e0663f"/><circle cx="590.0" cy="180.0" r="4" fill="#e0663f"/><text x="72" y="198" text-anchor="middle">Jan 26</text><text x="161" y="198" text-anchor="middle">Mar 26</text><text x="250" y="198" text-anchor="middle">May 26</text><text x="339" y="198" text-anchor="middle">Jul 26</text><text x="428" y="198" text-anchor="middle">Sep 26</text><text x="517" y="198" text-anchor="middle">Nov 26</text></svg><p><span style="color:#1687a7">■ Requests</span> </p></section><section><h2>Average daily requests by month</h2><div class="r"><span>2025-12</span><i><b style="width:70.4%"></b></i><span>8,418</span></div><div class="r"><span>2026-01</span><i><b style="width:94.1%"></b></i><span>11,244</span></div><div class="r"><span>2026-02</span><i><b style="width:100.0%"></b></i><span>11,955</span></div><div class="r"><span>2026-03</span><i><b style="width:92.4%"></b></i><span>11,046</span></div><div class="r"><span>2026-04</span><i><b style="width:84.3%"></b></i><span>10,075</span></div><div class="r"><span>2026-05</span><i><b style="width:89.6%"></b></i><span>10,711</span></div><div class="r"><span>2026-06</span><i><b style="width:93.4%"></b></i><span>11,163</span></div><div class="r"><span>2026-07</span><i><b style="width:92.6%"></b></i><span>11,071</span></div><div class="r"><span>2026-08</span><i><b style="width:88.8%"></b></i><span>10,611</span></div><div class="r"><span>2026-09</span><i><b style="width:90.3%"></b></i><span>10,790</span></div><div class="r"><span>2026-10</span><i><b style="width:93.8%"></b></i><span>11,219</span></div><div class="r"><span>2026-11</span><i><b style="width:92.7%"></b></i><span>11,088</span></div><div class="r"><span>2026-12</span><i><b style="width:88.5%"></b></i><span>10,575</span></div></section><section><h2>Average by weekday</h2><div class="r"><span>Mon</span><i><b style="width:99.5%"></b></i><span>11,677</span></div><div class="r"><span>Tue</span><i><b style="width:100.0%"></b></i><span>11,736</span></div><div class="r"><span>Wed</span><i><b style="width:93.5%"></b></i><span>10,969</span></div><div class="r"><span>Thu</span><i><b style="width:93.1%"></b></i><span>10,923</span></div><div class="r"><span>Fri</span><i><b style="width:93.8%"></b></i><span>11,010</span></div><div class="r"><span>Sat</span><i><b style="width:84.6%"></b></i><span>9,926</span></div><div class="r"><span>Sun</span><i><b style="width:86.2%"></b></i><span>10,120</span></div></section><section class=wide><h2>When requests arrive (darker = more)</h2><svg viewBox="0 0 590 170"><text x="30" y="22" text-anchor="end">Mon</text><rect x="36" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.38"><title>Mon 0:00: 535</title></rect><rect x="59" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.27"><title>Mon 1:00: 346</title></rect><rect x="82" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.24"><title>Mon 2:00: 284</title></rect><rect x="105" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.22"><title>Mon 3:00: 249</title></rect><rect x="128" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.20"><title>Mon 4:00: 221</title></rect><rect x="151" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.29"><title>Mon 5:00: 379</title></rect><rect x="174" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.42"><title>Mon 6:00: 610</title></rect><rect x="197" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Mon 7:00: 1,065</title></rect><rect x="220" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.93"><title>Mon 8:00: 1,541</title></rect><rect x="243" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.97"><title>Mon 9:00: 1,610</title></rect><rect x="266" y="8" width="21" height="18" fill="#1687a7" fill-opacity="1.00"><title>Mon 10:00: 1,654</title></rect><rect x="289" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.95"><title>Mon 11:00: 1,560</title></rect><rect x="312" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.89"><title>Mon 12:00: 1,459</title></rect><rect x="335" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.91"><title>Mon 13:00: 1,500</title></rect><rect x="358" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.95"><title>Mon 14:00: 1,574</title></rect><rect x="381" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.91"><title>Mon 15:00: 1,498</title></rect><rect x="404" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.82"><title>Mon 16:00: 1,330</title></rect><rect x="427" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.72"><title>Mon 17:00: 1,147</title></rect><rect x="450" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.65"><title>Mon 18:00: 1,027</title></rect><rect x="473" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Mon 19:00: 1,042</title></rect><rect x="496" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.64"><title>Mon 20:00: 1,003</title></rect><rect x="519" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Mon 21:00: 1,065</title></rect><rect x="542" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.63"><title>Mon 22:00: 999</title></rect><rect x="565" y="8" width="21" height="18" fill="#1687a7" fill-opacity="0.48"><title>Mon 23:00: 726</title></rect><text x="30" y="42" text-anchor="end">Tue</text><rect x="36" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.44"><title>Tue 0:00: 646</title></rect><rect x="59" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.30"><title>Tue 1:00: 392</title></rect><rect x="82" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.25"><title>Tue 2:00: 303</title></rect><rect x="105" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.23"><title>Tue 3:00: 273</title></rect><rect x="128" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.29"><title>Tue 4:00: 375</title></rect><rect x="151" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.34"><title>Tue 5:00: 467</title></rect><rect x="174" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.50"><title>Tue 6:00: 756</title></rect><rect x="197" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.76"><title>Tue 7:00: 1,229</title></rect><rect x="220" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.90"><title>Tue 8:00: 1,483</title></rect><rect x="243" y="28" width="21" height="18" fill="#1687a7" fill-opacity="1.00"><title>Tue 9:00: 1,659</title></rect><rect x="266" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.97"><title>Tue 10:00: 1,596</title></rect><rect x="289" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.93"><title>Tue 11:00: 1,532</title></rect><rect x="312" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.86"><title>Tue 12:00: 1,398</title></rect><rect x="335" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.88"><title>Tue 13:00: 1,449</title></rect><rect x="358" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.75"><title>Tue 14:00: 1,213</title></rect><rect x="381" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.80"><title>Tue 15:00: 1,301</title></rect><rect x="404" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.84"><title>Tue 16:00: 1,362</title></rect><rect x="427" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Tue 17:00: 1,045</title></rect><rect x="450" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.60"><title>Tue 18:00: 932</title></rect><rect x="473" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.64"><title>Tue 19:00: 1,018</title></rect><rect x="496" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Tue 20:00: 1,064</title></rect><rect x="519" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.68"><title>Tue 21:00: 1,086</title></rect><rect x="542" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Tue 22:00: 1,047</title></rect><rect x="565" y="28" width="21" height="18" fill="#1687a7" fill-opacity="0.50"><title>Tue 23:00: 761</title></rect><text x="30" y="62" text-anchor="end">Wed</text><rect x="36" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.46"><title>Wed 0:00: 679</title></rect><rect x="59" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.30"><title>Wed 1:00: 395</title></rect><rect x="82" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.22"><title>Wed 2:00: 248</title></rect><rect x="105" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.23"><title>Wed 3:00: 264</title></rect><rect x="128" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.24"><title>Wed 4:00: 287</title></rect><rect x="151" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.30"><title>Wed 5:00: 398</title></rect><rect x="174" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.40"><title>Wed 6:00: 584</title></rect><rect x="197" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.64"><title>Wed 7:00: 1,014</title></rect><rect x="220" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.81"><title>Wed 8:00: 1,324</title></rect><rect x="243" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.85"><title>Wed 9:00: 1,395</title></rect><rect x="266" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.85"><title>Wed 10:00: 1,392</title></rect><rect x="289" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.80"><title>Wed 11:00: 1,301</title></rect><rect x="312" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.76"><title>Wed 12:00: 1,224</title></rect><rect x="335" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.77"><title>Wed 13:00: 1,248</title></rect><rect x="358" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.71"><title>Wed 14:00: 1,129</title></rect><rect x="381" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.70"><title>Wed 15:00: 1,111</title></rect><rect x="404" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.72"><title>Wed 16:00: 1,148</title></rect><rect x="427" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Wed 17:00: 1,052</title></rect><rect x="450" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.62"><title>Wed 18:00: 966</title></rect><rect x="473" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.64"><title>Wed 19:00: 1,009</title></rect><rect x="496" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.63"><title>Wed 20:00: 992</title></rect><rect x="519" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.64"><title>Wed 21:00: 1,009</title></rect><rect x="542" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.55"><title>Wed 22:00: 851</title></rect><rect x="565" y="48" width="21" height="18" fill="#1687a7" fill-opacity="0.48"><title>Wed 23:00: 725</title></rect><text x="30" y="82" text-anchor="end">Thu</text><rect x="36" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.40"><title>Thu 0:00: 574</title></rect><rect x="59" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.27"><title>Thu 1:00: 346</title></rect><rect x="82" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.21"><title>Thu 2:00: 234</title></rect><rect x="105" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.19"><title>Thu 3:00: 206</title></rect><rect x="128" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.20"><title>Thu 4:00: 208</title></rect><rect x="151" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.28"><title>Thu 5:00: 365</title></rect><rect x="174" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.40"><title>Thu 6:00: 571</title></rect><rect x="197" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Thu 7:00: 1,067</title></rect><rect x="220" y="68" width="21" height="18" fill="#1687a7" fill-opacity="1.00"><title>Thu 8:00: 1,654</title></rect><rect x="243" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.93"><title>Thu 9:00: 1,526</title></rect><rect x="266" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.94"><title>Thu 10:00: 1,555</title></rect><rect x="289" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.94"><title>Thu 11:00: 1,547</title></rect><rect x="312" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.84"><title>Thu 12:00: 1,363</title></rect><rect x="335" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.89"><title>Thu 13:00: 1,468</title></rect><rect x="358" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.92"><title>Thu 14:00: 1,521</title></rect><rect x="381" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.85"><title>Thu 15:00: 1,384</title></rect><rect x="404" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.81"><title>Thu 16:00: 1,309</title></rect><rect x="427" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.80"><title>Thu 17:00: 1,297</title></rect><rect x="450" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.79"><title>Thu 18:00: 1,284</title></rect><rect x="473" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Thu 19:00: 1,046</title></rect><rect x="496" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Thu 20:00: 1,040</title></rect><rect x="519" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.66"><title>Thu 21:00: 1,053</title></rect><rect x="542" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.63"><title>Thu 22:00: 998</title></rect><rect x="565" y="68" width="21" height="18" fill="#1687a7" fill-opacity="0.52"><title>Thu 23:00: 798</title></rect><text x="30" y="102" text-anchor="end">Fri</text><rect x="36" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.39"><title>Fri 0:00: 563</title></rect><rect x="59" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.28"><title>Fri 1:00: 354</title></rect><rect x="82" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.25"><title>Fri 2:00: 303</title></rect><rect x="105" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.21"><title>Fri 3:00: 236</title></rect><rect x="128" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.22"><title>Fri 4:00: 261</title></rect><rect x="151" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.31"><title>Fri 5:00: 412</title></rect><rect x="174" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.41"><title>Fri 6:00: 598</title></rect><rect x="197" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.60"><title>Fri 7:00: 938</title></rect><rect x="220" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.82"><title>Fri 8:00: 1,338</title></rect><rect x="243" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.98"><title>Fri 9:00: 1,628</title></rect><rect x="266" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.97"><title>Fri 10:00: 1,605</title></rect><rect x="289" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.99"><title>Fri 11:00: 1,647</title></rect><rect x="312" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.84"><title>Fri 12:00: 1,369</title></rect><rect x="335" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.92"><title>Fri 13:00: 1,517</title></rect><rect x="358" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.83"><title>Fri 14:00: 1,354</title></rect><rect x="381" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.80"><title>Fri 15:00: 1,297</title></rect><rect x="404" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.77"><title>Fri 16:00: 1,242</title></rect><rect x="427" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.65"><title>Fri 17:00: 1,035</title></rect><rect x="450" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.62"><title>Fri 18:00: 980</title></rect><rect x="473" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.64"><title>Fri 19:00: 1,003</title></rect><rect x="496" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.65"><title>Fri 20:00: 1,022</title></rect><rect x="519" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Fri 21:00: 1,062</title></rect><rect x="542" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Fri 22:00: 1,071</title></rect><rect x="565" y="88" width="21" height="18" fill="#1687a7" fill-opacity="0.65"><title>Fri 23:00: 1,027</title></rect><text x="30" y="122" text-anchor="end">Sat</text><rect x="36" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.58"><title>Sat 0:00: 893</title></rect><rect x="59" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.46"><title>Sat 1:00: 685</title></rect><rect x="82" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.30"><title>Sat 2:00: 388</title></rect><rect x="105" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.25"><title>Sat 3:00: 312</title></rect><rect x="128" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.25"><title>Sat 4:00: 309</title></rect><rect x="151" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.26"><title>Sat 5:00: 327</title></rect><rect x="174" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.33"><title>Sat 6:00: 442</title></rect><rect x="197" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.50"><title>Sat 7:00: 763</title></rect><rect x="220" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.70"><title>Sat 8:00: 1,120</title></rect><rect x="243" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.78"><title>Sat 9:00: 1,257</title></rect><rect x="266" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.82"><title>Sat 10:00: 1,338</title></rect><rect x="289" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.79"><title>Sat 11:00: 1,277</title></rect><rect x="312" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.73"><title>Sat 12:00: 1,175</title></rect><rect x="335" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.74"><title>Sat 13:00: 1,196</title></rect><rect x="358" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Sat 14:00: 1,069</title></rect><rect x="381" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.74"><title>Sat 15:00: 1,199</title></rect><rect x="404" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.68"><title>Sat 16:00: 1,076</title></rect><rect x="427" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.62"><title>Sat 17:00: 970</title></rect><rect x="450" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.60"><title>Sat 18:00: 932</title></rect><rect x="473" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.60"><title>Sat 19:00: 933</title></rect><rect x="496" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.59"><title>Sat 20:00: 927</title></rect><rect x="519" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.65"><title>Sat 21:00: 1,033</title></rect><rect x="542" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.78"><title>Sat 22:00: 1,261</title></rect><rect x="565" y="108" width="21" height="18" fill="#1687a7" fill-opacity="0.73"><title>Sat 23:00: 1,168</title></rect><text x="30" y="142" text-anchor="end">Sun</text><rect x="36" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.65"><title>Sun 0:00: 1,023</title></rect><rect x="59" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.52"><title>Sun 1:00: 799</title></rect><rect x="82" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.38"><title>Sun 2:00: 541</title></rect><rect x="105" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.29"><title>Sun 3:00: 370</title></rect><rect x="128" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.29"><title>Sun 4:00: 375</title></rect><rect x="151" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.28"><title>Sun 5:00: 360</title></rect><rect x="174" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.32"><title>Sun 6:00: 424</title></rect><rect x="197" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.44"><title>Sun 7:00: 649</title></rect><rect x="220" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.58"><title>Sun 8:00: 907</title></rect><rect x="243" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.74"><title>Sun 9:00: 1,184</title></rect><rect x="266" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.68"><title>Sun 10:00: 1,080</title></rect><rect x="289" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.72"><title>Sun 11:00: 1,161</title></rect><rect x="312" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.71"><title>Sun 12:00: 1,128</title></rect><rect x="335" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.68"><title>Sun 13:00: 1,076</title></rect><rect x="358" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.67"><title>Sun 14:00: 1,070</title></rect><rect x="381" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.69"><title>Sun 15:00: 1,109</title></rect><rect x="404" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.71"><title>Sun 16:00: 1,134</title></rect><rect x="427" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.72"><title>Sun 17:00: 1,163</title></rect><rect x="450" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.70"><title>Sun 18:00: 1,127</title></rect><rect x="473" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.68"><title>Sun 19:00: 1,084</title></rect><rect x="496" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.69"><title>Sun 20:00: 1,094</title></rect><rect x="519" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.69"><title>Sun 21:00: 1,097</title></rect><rect x="542" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.62"><title>Sun 22:00: 982</title></rect><rect x="565" y="128" width="21" height="18" fill="#1687a7" fill-opacity="0.49"><title>Sun 23:00: 741</title></rect><text x="46" y="162" text-anchor="middle">0</text><text x="115" y="162" text-anchor="middle">3</text><text x="184" y="162" text-anchor="middle">6</text><text x="253" y="162" text-anchor="middle">9</text><text x="322" y="162" text-anchor="middle">12</text><text x="391" y="162" text-anchor="middle">15</text><text x="460" y="162" text-anchor="middle">18</text><text x="529" y="162" text-anchor="middle">21</text></svg></section><section><h2>Top complaints</h2><div class="r"><span>Illegal Parking</span><i><b style="width:100.0%"></b></i><span>28,056</span></div><div class="r"><span>HEAT/HOT WATER</span><i><b style="width:82.7%"></b></i><span>23,200</span></div><div class="r"><span>Noise - Residential</span><i><b style="width:51.9%"></b></i><span>14,557</span></div><div class="r"><span>Blocked Driveway</span><i><b style="width:28.2%"></b></i><span>7,921</span></div><div class="r"><span>Noise - Street/Sidewalk</span><i><b style="width:17.5%"></b></i><span>4,916</span></div><div class="r"><span>UNSANITARY CONDITION</span><i><b style="width:16.6%"></b></i><span>4,646</span></div><div class="r"><span>Noise</span><i><b style="width:10.8%"></b></i><span>3,035</span></div><div class="r"><span>Abandoned Vehicle</span><i><b style="width:10.3%"></b></i><span>2,900</span></div><div class="r"><span>PLUMBING</span><i><b style="width:10.3%"></b></i><span>2,893</span></div><div class="r"><span>Street Condition</span><i><b style="width:10.1%"></b></i><span>2,824</span></div></section><section><h2>Share closed within 24h, by complaint</h2><div class="r"><span>Illegal Parking</span><i><b style="width:99.8%"></b></i><span>99.7%</span></div><div class="r"><span>HEAT/HOT WATER</span><i><b style="width:17.3%"></b></i><span>17.3%</span></div><div class="r"><span>Noise - Residential</span><i><b style="width:99.8%"></b></i><span>99.7%</span></div><div class="r"><span>Blocked Driveway</span><i><b style="width:100.0%"></b></i><span>99.9%</span></div><div class="r"><span>Noise - Street/Sidewalk</span><i><b style="width:99.9%"></b></i><span>99.8%</span></div><div class="r"><span>UNSANITARY CONDITION</span><i><b style="width:2.3%"></b></i><span>2.3%</span></div><div class="r"><span>Noise</span><i><b style="width:18.1%"></b></i><span>18.1%</span></div><div class="r"><span>Abandoned Vehicle</span><i><b style="width:99.6%"></b></i><span>99.5%</span></div><div class="r"><span>PLUMBING</span><i><b style="width:4.7%"></b></i><span>4.7%</span></div><div class="r"><span>Street Condition</span><i><b style="width:38.3%"></b></i><span>38.3%</span></div></section><section><h2>Boroughs</h2><div class="r"><span>BROOKLYN</span><i><b style="width:100.0%"></b></i><span>53,185</span></div><div class="r"><span>QUEENS</span><i><b style="width:67.6%"></b></i><span>35,958</span></div><div class="r"><span>MANHATTAN</span><i><b style="width:66.6%"></b></i><span>35,422</span></div><div class="r"><span>BRONX</span><i><b style="width:61.5%"></b></i><span>32,699</span></div><div class="r"><span>STATEN ISLAND</span><i><b style="width:9.6%"></b></i><span>5,132</span></div><div class="r"><span>Unspecified</span><i><b style="width:0.3%"></b></i><span>164</span></div></section><section><h2>How requests are made</h2><div class="d"><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="15.9" fill="none" stroke="#1687a7" stroke-width="8" pathLength="100" stroke-dasharray="55.839689960629926 44.160310039370074" stroke-dashoffset="25"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#e0663f" stroke-width="8" pathLength="100" stroke-dasharray="18.64480807086614 81.35519192913387" stroke-dashoffset="-30.839689960629926"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#7a5cc2" stroke-width="8" pathLength="100" stroke-dasharray="18.287401574803148 81.71259842519686" stroke-dashoffset="-49.48449803149606"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#3a9d5d" stroke-width="8" pathLength="100" stroke-dasharray="6.760580708661418 93.23941929133858" stroke-dashoffset="-67.7718996062992"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#c99a12" stroke-width="8" pathLength="100" stroke-dasharray="0.46751968503937014 99.53248031496064" stroke-dashoffset="-74.53248031496062"/></svg><div><div><span style="color:#1687a7">■</span> ONLINE: 55.8%</div><div><span style="color:#e0663f">■</span> PHONE: 18.6%</div><div><span style="color:#7a5cc2">■</span> MOBILE: 18.3%</div><div><span style="color:#3a9d5d">■</span> UNKNOWN: 6.8%</div><div><span style="color:#c99a12">■</span> OTHER: 0.5%</div></div></div></section><section><h2>Time taken to close</h2><div class="r"><span>under 1h</span><i><b style="width:91.5%"></b></i><span>33,936</span></div><div class="r"><span>1-6h</span><i><b style="width:100.0%"></b></i><span>37,103</span></div><div class="r"><span>6-24h</span><i><b style="width:45.3%"></b></i><span>16,815</span></div><div class="r"><span>1-3 days</span><i><b style="width:62.1%"></b></i><span>23,025</span></div><div class="r"><span>3-7 days</span><i><b style="width:47.9%"></b></i><span>17,783</span></div><div class="r"><span>over 7 days</span><i><b style="width:48.3%"></b></i><span>17,926</span></div></section><section><h2>Statistical tests</h2><div class="w"><table class="dataframe">
   <thead>
     <tr style="text-align: right;">
       <th>test</th>
@@ -211,7 +26,7 @@
       <td></td>
     </tr>
   </tbody>
-</table></div><h2>Complaint groups by time of day</h2><div class="w"><table class="dataframe">
+</table></div></section><section><h2>Forecast check: last 28 days</h2><svg viewBox="0 0 610 205"><line x1="50" x2="590" y1="180.0" y2="180.0" stroke="#8884"/><text x="44" y="184" text-anchor="end">475</text><line x1="50" x2="590" y1="125.00000000000001" y2="125.00000000000001" stroke="#8884"/><text x="44" y="129" text-anchor="end">4,480</text><line x1="50" x2="590" y1="70.00000000000003" y2="70.00000000000003" stroke="#8884"/><text x="44" y="74" text-anchor="end">8,484</text><line x1="50" x2="590" y1="15.0" y2="15.0" stroke="#8884"/><text x="44" y="19" text-anchor="end">12,489</text><polyline fill="none" stroke="#1687a7" stroke-width="2" points="50.0,59.2 70.0,40.6 90.0,60.3 110.0,55.7 130.0,17.1 150.0,15.0 170.0,19.2 190.0,28.9 210.0,32.7 230.0,47.7 250.0,48.4 270.0,17.4 290.0,21.5 310.0,26.0 330.0,29.4 350.0,32.5 370.0,49.8 390.0,55.5 410.0,32.7 430.0,40.4 450.0,21.4 470.0,24.0 490.0,33.7 510.0,60.9 530.0,54.9 550.0,33.1 570.0,44.5 590.0,180.0"/><polyline fill="none" stroke="#e0663f" stroke-width="2" points="50.0,32.5 70.0,49.7 90.0,52.5 110.0,53.6 130.0,31.5 150.0,19.5 170.0,26.7 190.0,25.2 210.0,30.5 230.0,46.5 250.0,44.4 270.0,27.4 290.0,19.0 310.0,30.3 330.0,31.0 350.0,31.1 370.0,47.3 390.0,46.4 410.0,31.6 430.0,28.6 450.0,42.2 470.0,28.0 490.0,28.1 510.0,48.2 530.0,53.5 550.0,31.1 570.0,28.3 590.0,45.2"/></svg><p><span style="color:#1687a7">■ Actual</span> <span style="color:#e0663f">■ Forecast</span> </p><p>Average error 846; same day last week 1,063.</p></section><section><h2>Forecast: next 14 days</h2><div class="r"><span>24 Dec</span><i><b style="width:33.1%"></b></i><span>3,901</span></div><div class="r"><span>25 Dec</span><i><b style="width:52.3%"></b></i><span>6,167</span></div><div class="r"><span>26 Dec</span><i><b style="width:55.5%"></b></i><span>6,540</span></div><div class="r"><span>27 Dec</span><i><b style="width:64.4%"></b></i><span>7,586</span></div><div class="r"><span>28 Dec</span><i><b style="width:81.6%"></b></i><span>9,624</span></div><div class="r"><span>29 Dec</span><i><b style="width:85.3%"></b></i><span>10,051</span></div><div class="r"><span>30 Dec</span><i><b style="width:86.3%"></b></i><span>10,167</span></div><div class="r"><span>31 Dec</span><i><b style="width:88.7%"></b></i><span>10,458</span></div><div class="r"><span>01 Jan</span><i><b style="width:91.1%"></b></i><span>10,737</span></div><div class="r"><span>02 Jan</span><i><b style="width:83.3%"></b></i><span>9,821</span></div><div class="r"><span>03 Jan</span><i><b style="width:85.7%"></b></i><span>10,098</span></div><div class="r"><span>04 Jan</span><i><b style="width:99.1%"></b></i><span>11,680</span></div><div class="r"><span>05 Jan</span><i><b style="width:100.0%"></b></i><span>11,787</span></div><div class="r"><span>06 Jan</span><i><b style="width:93.3%"></b></i><span>11,002</span></div></section><section><h2>Complaint map (PCA of hourly pattern)</h2><svg viewBox="0 0 600 240"><circle cx="206" cy="80" r="6" fill="#3a9d5d"><title>Illegal Parking (group 4)</title></circle><circle cx="215" cy="62" r="6" fill="#3a9d5d"><title>HEAT/HOT WATER (group 4)</title></circle><circle cx="449" cy="105" r="6" fill="#1687a7"><title>Noise - Residential (group 1)</title></circle><circle cx="228" cy="85" r="6" fill="#3a9d5d"><title>Blocked Driveway (group 4)</title></circle><circle cx="474" cy="132" r="6" fill="#1687a7"><title>Noise - Street/Sidewalk (group 1)</title></circle><circle cx="98" cy="101" r="6" fill="#7a5cc2"><title>UNSANITARY CONDITION (group 3)</title></circle><circle cx="269" cy="27" r="6" fill="#3a9d5d"><title>Noise (group 4)</title></circle><circle cx="121" cy="66" r="6" fill="#e0663f"><title>Abandoned Vehicle (group 2)</title></circle><circle cx="92" cy="103" r="6" fill="#7a5cc2"><title>PLUMBING (group 3)</title></circle><circle cx="91" cy="131" r="6" fill="#7a5cc2"><title>Street Condition (group 3)</title></circle><circle cx="580" cy="90" r="6" fill="#1687a7"><title>Noise - Commercial (group 1)</title></circle><circle cx="70" cy="106" r="6" fill="#7a5cc2"><title>PAINT/PLASTER (group 3)</title></circle><circle cx="63" cy="44" r="6" fill="#e0663f"><title>Dirty Condition (group 2)</title></circle><circle cx="184" cy="174" r="6" fill="#3a9d5d"><title>Street Light Condition (group 4)</title></circle><circle cx="109" cy="51" r="6" fill="#e0663f"><title>Encampment (group 2)</title></circle><circle cx="44" cy="110" r="6" fill="#7a5cc2"><title>General Construction/Plumbing (group 3)</title></circle><circle cx="65" cy="113" r="6" fill="#7a5cc2"><title>Water Maintenance (group 3)</title></circle><circle cx="42" cy="220" r="6" fill="#7a5cc2"><title>Sewer Maintenance (group 3)</title></circle><circle cx="67" cy="118" r="6" fill="#7a5cc2"><title>DOOR/WINDOW (group 3)</title></circle><circle cx="86" cy="103" r="6" fill="#7a5cc2"><title>GENERAL (group 3)</title></circle><circle cx="84" cy="126" r="6" fill="#7a5cc2"><title>WATER LEAK (group 3)</title></circle><circle cx="385" cy="121" r="6" fill="#1687a7"><title>Noise - Vehicle (group 1)</title></circle><circle cx="88" cy="80" r="6" fill="#e0663f"><title>Unsanitary Condition (group 2)</title></circle><circle cx="107" cy="143" r="6" fill="#7a5cc2"><title>Traffic Signal Condition (group 3)</title></circle><circle cx="179" cy="52" r="6" fill="#3a9d5d"><title>Homeless Person Assistance (group 4)</title></circle><circle cx="55" cy="62" r="6" fill="#e0663f"><title>Illegal Dumping (group 2)</title></circle><circle cx="104" cy="117" r="6" fill="#7a5cc2"><title>ELECTRIC (group 3)</title></circle><circle cx="20" cy="20" r="6" fill="#e0663f"><title>Traffic (group 2)</title></circle><circle cx="85" cy="70" r="6" fill="#e0663f"><title>Derelict Vehicles (group 2)</title></circle><circle cx="35" cy="119" r="6" fill="#7a5cc2"><title>Sidewalk Condition (group 3)</title></circle></svg><p>Each dot is a complaint type; colour is its K-Means group.</p></section><section><h2>Hourly pattern of each group (% of requests)</h2><svg viewBox="0 0 610 205"><line x1="50" x2="590" y1="180.0" y2="180.0" stroke="#8884"/><text x="44" y="184" text-anchor="end">0</text><line x1="50" x2="590" y1="125.0" y2="125.0" stroke="#8884"/><text x="44" y="129" text-anchor="end">4</text><line x1="50" x2="590" y1="69.99999999999999" y2="69.99999999999999" stroke="#8884"/><text x="44" y="74" text-anchor="end">7</text><line x1="50" x2="590" y1="15.0" y2="15.0" stroke="#8884"/><text x="44" y="19" text-anchor="end">11</text><polyline fill="none" stroke="#1687a7" stroke-width="2" points="50.0,39.0 73.5,84.3 97.0,114.4 120.4,135.8 143.9,141.9 167.4,151.7 190.9,153.4 214.3,151.5 237.8,146.8 261.3,151.2 284.8,151.4 308.3,148.8 331.7,142.5 355.2,139.0 378.7,144.6 402.2,125.1 425.7,115.3 449.1,119.4 472.6,106.4 496.1,102.6 519.6,91.2 543.0,64.8 566.5,15.0 590.0,27.1"/><polyline fill="none" stroke="#e0663f" stroke-width="2" points="50.0,161.2 73.5,168.0 97.0,170.5 120.4,172.3 143.9,169.0 167.4,162.9 190.9,133.5 214.3,104.5 237.8,47.1 261.3,39.1 284.8,35.7 308.3,57.7 331.7,65.6 355.2,78.6 378.7,69.9 402.2,95.1 425.7,98.1 449.1,112.9 472.6,124.6 496.1,134.2 519.6,135.6 543.0,137.8 566.5,137.6 590.0,151.6"/><polyline fill="none" stroke="#7a5cc2" stroke-width="2" points="50.0,161.0 73.5,167.1 97.0,169.3 120.4,171.1 143.9,170.0 167.4,164.9 190.9,157.4 214.3,128.9 237.8,94.4 261.3,66.3 284.8,54.0 308.3,54.1 331.7,63.6 355.2,42.3 378.7,45.4 402.2,68.9 425.7,69.9 449.1,112.9 472.6,118.6 496.1,121.3 519.6,132.0 543.0,137.8 566.5,143.8 590.0,148.2"/><polyline fill="none" stroke="#3a9d5d" stroke-width="2" points="50.0,136.5 73.5,148.0 97.0,161.1 120.4,161.2 143.9,154.0 167.4,146.4 190.9,133.0 214.3,106.7 237.8,82.0 261.3,80.7 284.8,88.7 308.3,96.2 331.7,106.4 355.2,108.3 378.7,111.2 402.2,104.7 425.7,98.4 449.1,93.3 472.6,98.4 496.1,102.5 519.6,105.7 543.0,102.7 566.5,107.3 590.0,129.8"/><text x="50" y="198" text-anchor="middle">0</text><text x="144" y="198" text-anchor="middle">4</text><text x="238" y="198" text-anchor="middle">8</text><text x="332" y="198" text-anchor="middle">12</text><text x="426" y="198" text-anchor="middle">16</text><text x="520" y="198" text-anchor="middle">20</text></svg><p><span style="color:#1687a7">■ Group 1</span> <span style="color:#e0663f">■ Group 2</span> <span style="color:#7a5cc2">■ Group 3</span> <span style="color:#3a9d5d">■ Group 4</span> </p></section><section><h2>Members of each group</h2><div class="w"><table class="dataframe">
   <thead>
     <tr style="text-align: right;">
       <th>complaint</th>
@@ -371,7 +186,97 @@
       <td>8</td>
     </tr>
   </tbody>
-</table></div><h2>Will it close within 24 hours?</h2><div class="w"><table class="dataframe">
+</table></div></section><section><h2>Unusual days</h2><div class="w"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>day</th>
+      <th>requests</th>
+      <th>score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>24 Dec 2025</td>
+      <td>7780</td>
+      <td>-4.1</td>
+    </tr>
+    <tr>
+      <td>25 Dec 2025</td>
+      <td>6216</td>
+      <td>-5.7</td>
+    </tr>
+    <tr>
+      <td>24 Jan 2026</td>
+      <td>13022</td>
+      <td>3.8</td>
+    </tr>
+    <tr>
+      <td>26 Jan 2026</td>
+      <td>15728</td>
+      <td>5.2</td>
+    </tr>
+    <tr>
+      <td>27 Jan 2026</td>
+      <td>19226</td>
+      <td>9.2</td>
+    </tr>
+    <tr>
+      <td>28 Jan 2026</td>
+      <td>16983</td>
+      <td>7.0</td>
+    </tr>
+    <tr>
+      <td>29 Jan 2026</td>
+      <td>15362</td>
+      <td>5.3</td>
+    </tr>
+    <tr>
+      <td>30 Jan 2026</td>
+      <td>15448</td>
+      <td>5.6</td>
+    </tr>
+    <tr>
+      <td>01 Feb 2026</td>
+      <td>15685</td>
+      <td>7.1</td>
+    </tr>
+    <tr>
+      <td>08 Feb 2026</td>
+      <td>14515</td>
+      <td>5.7</td>
+    </tr>
+    <tr>
+      <td>09 Feb 2026</td>
+      <td>14845</td>
+      <td>4.1</td>
+    </tr>
+    <tr>
+      <td>23 Feb 2026</td>
+      <td>15424</td>
+      <td>4.8</td>
+    </tr>
+    <tr>
+      <td>24 Feb 2026</td>
+      <td>22805</td>
+      <td>13.5</td>
+    </tr>
+    <tr>
+      <td>02 Jul 2026</td>
+      <td>14141</td>
+      <td>3.9</td>
+    </tr>
+    <tr>
+      <td>04 Jul 2026</td>
+      <td>13149</td>
+      <td>3.9</td>
+    </tr>
+    <tr>
+      <td>23 Dec 2026</td>
+      <td>475</td>
+      <td>-12.9</td>
+    </tr>
+  </tbody>
+</table></div></section><section><h2>ROC curves (false positive rate across, true positive rate up)</h2><svg viewBox="0 0 610 205"><line x1="50" x2="590" y1="180.0" y2="180.0" stroke="#8884"/><text x="44" y="184" text-anchor="end">0.0</text><line x1="50" x2="590" y1="125.0" y2="125.0" stroke="#8884"/><text x="44" y="129" text-anchor="end">0.3</text><line x1="50" x2="590" y1="70.0" y2="70.0" stroke="#8884"/><text x="44" y="74" text-anchor="end">0.7</text><line x1="50" x2="590" y1="15.0" y2="15.0" stroke="#8884"/><text x="44" y="19" text-anchor="end">1.0</text><polyline fill="none" stroke="#1687a7" stroke-width="2" points="50.0,179.4 55.4,36.4 60.8,32.6 66.2,31.0 71.6,28.9 77.0,27.6 82.4,26.4 87.8,25.5 93.2,24.8 98.6,24.3 104.0,23.7 109.4,23.2 114.8,22.8 120.2,22.5 125.6,22.1 131.0,21.8 136.4,21.5 141.8,21.2 147.2,21.0 152.6,20.8 158.0,20.6 163.4,20.4 168.8,20.0 174.2,19.8 179.6,19.6 185.0,19.4 190.4,19.2 195.8,19.1 201.2,18.9 206.6,18.8 212.0,18.5 217.4,18.3 222.8,18.1 228.2,17.9 233.6,17.7 239.0,17.6 244.4,17.4 249.8,17.3 255.2,17.2 260.6,17.0 266.0,16.9 271.4,16.8 276.8,16.7 282.2,16.7 287.6,16.6 293.0,16.5 298.4,16.4 303.8,16.3 309.2,16.3 314.6,16.2 320.0,16.1 325.4,16.1 330.8,16.0 336.2,16.0 341.6,15.9 347.0,15.9 352.4,15.8 357.8,15.8 363.2,15.8 368.6,15.7 374.0,15.6 379.4,15.6 384.8,15.5 390.2,15.5 395.6,15.4 401.0,15.4 406.4,15.3 411.8,15.3 417.2,15.3 422.6,15.3 428.0,15.2 433.4,15.2 438.8,15.2 444.2,15.1 449.6,15.1 455.0,15.1 460.4,15.0 465.8,15.0 471.2,15.0 476.6,15.0 482.0,15.0 487.4,15.0 492.8,15.0 498.2,15.0 503.6,15.0 509.0,15.0 514.4,15.0 519.8,15.0 525.2,15.0 530.6,15.0 536.0,15.0 541.4,15.0 546.8,15.0 552.2,15.0 557.6,15.0 563.0,15.0 568.4,15.0 573.8,15.0 579.2,15.0 584.6,15.0 590.0,15.0"/><polyline fill="none" stroke="#e0663f" stroke-width="2" points="50.0,172.2 55.4,35.4 60.8,32.7 66.2,30.6 71.6,29.2 77.0,27.6 82.4,26.2 87.8,25.2 93.2,24.6 98.6,24.0 104.0,23.6 109.4,23.2 114.8,22.8 120.2,22.4 125.6,22.1 131.0,21.7 136.4,21.4 141.8,21.1 147.2,20.9 152.6,20.8 158.0,20.5 163.4,20.3 168.8,20.1 174.2,19.9 179.6,19.7 185.0,19.6 190.4,19.4 195.8,19.2 201.2,19.0 206.6,18.9 212.0,18.7 217.4,18.5 222.8,18.4 228.2,18.2 233.6,18.1 239.0,18.0 244.4,17.9 249.8,17.8 255.2,17.7 260.6,17.5 266.0,17.4 271.4,17.3 276.8,17.2 282.2,17.2 287.6,17.1 293.0,17.0 298.4,16.9 303.8,16.9 309.2,16.8 314.6,16.7 320.0,16.6 325.4,16.6 330.8,16.5 336.2,16.4 341.6,16.4 347.0,16.3 352.4,16.2 357.8,16.2 363.2,16.1 368.6,16.1 374.0,16.0 379.4,15.9 384.8,15.9 390.2,15.8 395.6,15.8 401.0,15.8 406.4,15.7 411.8,15.7 417.2,15.6 422.6,15.6 428.0,15.5 433.4,15.5 438.8,15.5 444.2,15.5 449.6,15.4 455.0,15.4 460.4,15.4 465.8,15.3 471.2,15.3 476.6,15.3 482.0,15.3 487.4,15.2 492.8,15.2 498.2,15.2 503.6,15.2 509.0,15.2 514.4,15.2 519.8,15.1 525.2,15.1 530.6,15.1 536.0,15.1 541.4,15.1 546.8,15.1 552.2,15.1 557.6,15.1 563.0,15.0 568.4,15.0 573.8,15.0 579.2,15.0 584.6,15.0 590.0,15.0"/><polyline fill="none" stroke="#7a5cc2" stroke-width="2" points="50.0,175.5 55.4,35.0 60.8,32.0 66.2,30.1 71.6,28.2 77.0,26.9 82.4,25.8 87.8,25.1 93.2,24.5 98.6,23.7 104.0,23.2 109.4,22.7 114.8,22.3 120.2,22.0 125.6,21.7 131.0,21.3 136.4,20.9 141.8,20.6 147.2,20.4 152.6,20.1 158.0,19.9 163.4,19.7 168.8,19.5 174.2,19.3 179.6,19.2 185.0,18.9 190.4,18.8 195.8,18.7 201.2,18.6 206.6,18.4 212.0,18.2 217.4,18.0 222.8,17.9 228.2,17.8 233.6,17.6 239.0,17.4 244.4,17.3 249.8,17.2 255.2,17.0 260.6,16.9 266.0,16.8 271.4,16.8 276.8,16.7 282.2,16.6 287.6,16.5 293.0,16.5 298.4,16.4 303.8,16.3 309.2,16.3 314.6,16.2 320.0,16.1 325.4,16.0 330.8,16.0 336.2,16.0 341.6,15.9 347.0,15.9 352.4,15.9 357.8,15.9 363.2,15.8 368.6,15.8 374.0,15.8 379.4,15.7 384.8,15.7 390.2,15.6 395.6,15.6 401.0,15.6 406.4,15.5 411.8,15.5 417.2,15.5 422.6,15.4 428.0,15.4 433.4,15.4 438.8,15.3 444.2,15.3 449.6,15.3 455.0,15.3 460.4,15.3 465.8,15.2 471.2,15.2 476.6,15.1 482.0,15.1 487.4,15.1 492.8,15.1 498.2,15.1 503.6,15.0 509.0,15.0 514.4,15.0 519.8,15.0 525.2,15.0 530.6,15.0 536.0,15.0 541.4,15.0 546.8,15.0 552.2,15.0 557.6,15.0 563.0,15.0 568.4,15.0 573.8,15.0 579.2,15.0 584.6,15.0 590.0,15.0"/><polyline fill="none" stroke="#3a9d5d" stroke-width="2" points="50.0,180.0 55.4,178.3 60.8,176.7 66.2,175.1 71.6,173.4 77.0,171.8 82.4,170.1 87.8,168.4 93.2,166.8 98.6,165.2 104.0,163.5 109.4,161.8 114.8,160.2 120.2,158.6 125.6,156.9 131.0,155.2 136.4,153.6 141.8,151.9 147.2,150.3 152.6,148.7 158.0,147.0 163.4,145.3 168.8,143.7 174.2,142.1 179.6,140.4 185.0,138.8 190.4,137.1 195.8,135.4 201.2,133.8 206.6,132.2 212.0,130.5 217.4,128.8 222.8,127.2 228.2,125.5 233.6,123.9 239.0,122.2 244.4,120.6 249.8,119.0 255.2,117.3 260.6,115.6 266.0,114.0 271.4,112.3 276.8,110.7 282.2,109.0 287.6,107.4 293.0,105.8 298.4,104.1 303.8,102.4 309.2,100.8 314.6,99.2 320.0,97.5 325.4,95.8 330.8,94.2 336.2,92.5 341.6,90.9 347.0,89.2 352.4,87.6 357.8,85.9 363.2,84.3 368.6,82.7 374.0,81.0 379.4,79.4 384.8,77.7 390.2,76.0 395.6,74.4 401.0,72.8 406.4,71.1 411.8,69.4 417.2,67.8 422.6,66.1 428.0,64.5 433.4,62.9 438.8,61.2 444.2,59.5 449.6,57.9 455.0,56.2 460.4,54.6 465.8,53.0 471.2,51.3 476.6,49.7 482.0,48.0 487.4,46.3 492.8,44.7 498.2,43.0 503.6,41.4 509.0,39.8 514.4,38.1 519.8,36.4 525.2,34.8 530.6,33.2 536.0,31.5 541.4,29.8 546.8,28.2 552.2,26.5 557.6,24.9 563.0,23.2 568.4,21.6 573.8,20.0 579.2,18.3 584.6,16.7 590.0,15.0"/></svg><p><span style="color:#1687a7">■ Logistic regression</span> <span style="color:#e0663f">■ Random forest</span> <span style="color:#7a5cc2">■ Gradient boosting</span> <span style="color:#3a9d5d">■ Guessing</span> </p></section><section><h2>Model scores</h2><div class="w"><table class="dataframe">
   <thead>
     <tr style="text-align: right;">
       <th>model</th>
@@ -396,37 +301,24 @@
       <td>0.981</td>
     </tr>
   </tbody>
-</table></div><p>Chosen on validation data: Gradient boosting.</p><h2>What the model uses</h2><div class="w"><table class="dataframe">
+</table></div><p>Chosen on validation data: Gradient boosting.</p></section><section><h2>Confusion matrix</h2><div class="w"><table class="dataframe">
   <thead>
     <tr style="text-align: right;">
-      <th>feature</th>
-      <th>auc_drop</th>
+      <th></th>
+      <th>Predicted slower</th>
+      <th>Predicted within 24h</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>agency</td>
-      <td>0.467</td>
+      <td>Actually slower</td>
+      <td>14838</td>
+      <td>731</td>
     </tr>
     <tr>
-      <td>complaint_type</td>
-      <td>0.024</td>
-    </tr>
-    <tr>
-      <td>open_data_channel_type</td>
-      <td>0.004</td>
-    </tr>
-    <tr>
-      <td>borough</td>
-      <td>0.002</td>
-    </tr>
-    <tr>
-      <td>hour</td>
-      <td>0.001</td>
-    </tr>
-    <tr>
-      <td>weekday</td>
-      <td>0.000</td>
+      <td>Actually within 24h</td>
+      <td>1874</td>
+      <td>23197</td>
     </tr>
   </tbody>
-</table></div>
+</table></div></section><section><h2>What the model uses (drop in AUC)</h2><div class="r"><span>agency</span><i><b style="width:100.0%"></b></i><span>0.456</span></div><div class="r"><span>complaint_type</span><i><b style="width:5.3%"></b></i><span>0.024</span></div><div class="r"><span>open_data_channel_type</span><i><b style="width:0.9%"></b></i><span>0.004</span></div><div class="r"><span>borough</span><i><b style="width:0.4%"></b></i><span>0.002</span></div><div class="r"><span>hour</span><i><b style="width:0.2%"></b></i><span>0.001</span></div><div class="r"><span>weekday</span><i><b style="width:0.0%"></b></i><span>0.0</span></div></section></main>
